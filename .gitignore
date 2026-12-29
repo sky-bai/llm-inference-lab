@@ -1,0 +1,39 @@
+# 本机配置与凭据
+.DS_Store
+.env
+.env.*
+!.env.example
+.ssh/
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+private/
+secrets/
+*.log
+# 环境、缓存与模型
+.venv/
+venv/
+a100-env/
+__pycache__/
+*.py[cod]
+.cache/
+models/
+weights/
+checkpoints/
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+# 原始数据与实验输出
+data/
+raw/
+outputs/
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
