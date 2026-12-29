@@ -28,7 +28,7 @@ nvidia-smi
 watch -n 1 nvidia-smi
 ```
 
-观察约 10 秒，按 Ctrl+C 退出。下次在模型加载完成后、生成回答时各观察一次，填入[实测记录](../benchmarks/README.md)。比较三组数据时，保留采样时间和采样间隔。
+观察约 10 秒，按 Ctrl+C 退出。本次只补充了启动期间的快照，详见[实测记录](../benchmarks/README.md)。比较三组数据时，保留采样时间和采样间隔。
 
 ## 从磁盘到 GPU
 

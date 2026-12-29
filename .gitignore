@@ -37,3 +37,11 @@ outputs/
 *.mov
 *.wav
 *.mp3
+
+# 下载续传、运行结果与本地连接配置
+*.aria2
+*.tar.zst
+*.deb
+*.jsonl
+.local/
+ssh-config.local
